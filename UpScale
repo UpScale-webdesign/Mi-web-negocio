@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Upscale Web Design | Diseño web para negocios locales</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+     <!-- Header -->
+  <header>
+    <div class="menu-btn">☰</div>
+    <div class="logo">
+        <img src="img/logo.png" alt="Upscale Web Design logo">
+    </div>
+  </header>
+
+    <nav class="mobile-menu">
+      <a href="#">Inicio</a>
+      <a href="#">Servicios</a>
+      <a href="#">Proceso</a>
+      <a href="#">Contacto</a>
+    </nav>
+      <!-- Section/Hero -->
+  <section id="hero">
+    <h1>Consigue una web profesional para tu negocio sin pagar precios de agencia</h1>
+    
+    <p>
+        Diseño páginas web modernas, rápidas y optimizadas para atraer clientes,
+        pensadas para pequeños negocios que quieren crecer online.
+    </p>
+
+    <button>Solicitar presupuesto</button>
+  </section>
+      <!-- Section/beneficios -->
+    <section id="beneficios">
+    <h2>¿Por qué elegir Upscale?</h2>
+    <div>
+        <p>Diseño moderno</p>
+        <p>Optimización SEO</p>
+        <p>Web adaptada a cualquier dispositivo</p>
+    </div>
+  </section>
+     <!-- section/servicios -->
+    <section id="servicios">
+    <h2>Servicios</h2>
+    <ul>
+        <li>Diseño de páginas web</li>
+        <li>Rediseño de webs antiguas</li>
+        <li>Optimización SEO </li>
+    </ul>
+</section>
+      <!-- section/proceso-->
+    <section id="proceso">
+    <h2>¿Cómo trabajo?</h2>
+    <ol>
+        <li>Contacto inicial</li>
+        <li>Diseño de propuesta</li>
+        <li>Desarrollo web</li>
+        <li>Entrega final</li>
+    </ol>
+</section>
+        <!-- section/cita -->
+    <section id="cta">
+    <h2>¿Listo para tener tu propia web?</h2>
+    <button>Contacta ahora</button>
+  </section>
+    <!-- footer -->
+  <footer>
+    <p>© 2026 Upscale Web Design</p>
+</footer>
+   <!-- script/menu-btn-->
+  <script>
+    const btn = document.querySelector('.menu-btn');
+    const menu = document.querySelector('.mobile-menu');
+
+    btn.addEventListener('click', () => {
+        menu.style.display = menu.style.display === 'flex' ? 'none' : 'flex';
+    });
+</script>
+</body>
+</html>
